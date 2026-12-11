@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  BeforeAfterPro
-//
-//  Created by Oliver Whitehead on 11/12/2026.
-//
-
 import SwiftUI
 import SwiftData
 

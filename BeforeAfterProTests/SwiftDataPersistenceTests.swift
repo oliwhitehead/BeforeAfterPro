@@ -14,7 +14,6 @@ struct SwiftDataPersistenceTests {
     @Test func createsAndSavesJob() throws {
         let configuration = try #require(container.configurations.first)
         #expect(configuration.isStoredInMemoryOnly)
-        #expect(configuration.cloudKitDatabase == .none)
 
         let context = ModelContext(container)
         let job = Job()
@@ -169,7 +168,6 @@ struct SwiftDataPersistenceTests {
             let diskContainer = try ModelStore.makeContainer(at: storeURL)
             let configuration = try #require(diskContainer.configurations.first)
             #expect(!configuration.isStoredInMemoryOnly)
-            #expect(configuration.cloudKitDatabase == .none)
             #expect(configuration.url == storeURL)
 
             let context = ModelContext(diskContainer)

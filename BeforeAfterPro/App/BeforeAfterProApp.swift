@@ -8,7 +8,9 @@ struct BeforeAfterProApp: App {
 
     init() {
         do {
-            container = try ModelStore.makeContainer()
+            let store = try ModelStore.makeContainer()
+            try JobReferenceService.prepareStore(in: store)
+            container = store
         } catch {
             container = nil
             Logger(subsystem: "BeforeAfterPro", category: "Storage")

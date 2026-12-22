@@ -1,6 +1,7 @@
 import SwiftUI
 
 struct AppCard<Content: View>: View {
+    var borderColor: Color = AppColor.border
     @ViewBuilder let content: Content
 
     var body: some View {
@@ -10,7 +11,7 @@ struct AppCard<Content: View>: View {
             .background(AppColor.surface, in: RoundedRectangle(cornerRadius: AppRadius.card))
             .overlay {
                 RoundedRectangle(cornerRadius: AppRadius.card)
-                    .strokeBorder(AppColor.border)
+                    .strokeBorder(borderColor)
                     .allowsHitTesting(false)
             }
     }

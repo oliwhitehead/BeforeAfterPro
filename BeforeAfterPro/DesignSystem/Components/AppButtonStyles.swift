@@ -7,8 +7,8 @@ struct PrimaryButtonStyle: ButtonStyle {
             .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity, minHeight: 44)
             .padding(AppSpacing.small)
-            .foregroundStyle(.white)
-            .background(AppColor.brand, in: RoundedRectangle(cornerRadius: AppRadius.control))
+            .foregroundStyle(AppColor.primaryButtonText)
+            .background(AppColor.primaryButtonFill, in: RoundedRectangle(cornerRadius: AppRadius.control))
             .opacity(configuration.isPressed ? 0.8 : 1)
     }
 }

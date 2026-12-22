@@ -13,7 +13,13 @@ enum AppColor {
     static let accent = adaptive(light: 0x245BC2, dark: 0x81A9FF)
     static let brand = rgb(0x3978F6)
     static let onBrand = rgb(0x101318)
+    static let primaryButtonFill = adaptive(light: 0x326FE8, dark: 0x81A9FF)
+    static let primaryButtonText = adaptive(light: 0xFFFFFF, dark: 0x101318)
     static let success = adaptive(light: 0x087551, dark: 0x27C58A)
+    static let inProgress = adaptive(light: 0x824000, dark: 0xFFD18F)
+    static let jobInProgressFill = adaptive(light: 0xFFF3E4, dark: 0x211A13)
+    static let jobCompletedFill = adaptive(light: 0xEAF8F1, dark: 0x14221C)
+    static let jobCompletedText = adaptive(light: 0x086A49, dark: 0x43D9A1)
     static let border = adaptive(light: 0xDCE2EC, dark: 0x374353)
 
     private static func adaptive(light: UInt32, dark: UInt32) -> Color {

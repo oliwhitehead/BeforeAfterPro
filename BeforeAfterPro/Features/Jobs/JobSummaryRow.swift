@@ -21,9 +21,7 @@ struct JobSummaryRow: View {
                 Text(job.createdAt, format: .dateTime.day().month().year())
                     .font(AppType.detail)
                     .foregroundStyle(AppColor.secondaryText)
-                Text(job.status.label)
-                    .font(AppType.badge)
-                    .foregroundStyle(job.status == .completed ? AppColor.success : AppColor.accent)
+                JobStatusBadge(status: job.status)
             }
         }
         .accessibilityElement(children: .combine)

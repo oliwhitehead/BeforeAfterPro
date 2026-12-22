@@ -103,6 +103,7 @@ For every development task:
 6. Build and test where the environment permits.
 7. Report any errors, limitations or incomplete functionality.
 8. Provide clear manual testing instructions.
+9. After completing each development task, update the repository-root `DEVELOPMENT_LOG.md` before handing off. Append a dated entry and refresh the current status as needed. Record scope, affected files, build and test results actually obtained, checkpoints, limitations and the next step. Preserve earlier entries, distinguish unverified information from verified results and exclude credentials, personal information and customer data. Keep the log outside the application target.
 
 The full product specification should be consulted whenever a requirement is unclear.
 

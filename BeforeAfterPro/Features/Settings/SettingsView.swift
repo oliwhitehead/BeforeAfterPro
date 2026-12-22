@@ -47,7 +47,7 @@ private struct ProUpgradeCard: View {
                 Button("Upgrade to Pro") {
                     showsProNotice = true
                 }
-                .buttonStyle(SecondaryButtonStyle())
+                .buttonStyle(PrimaryButtonStyle())
             }
         }
         .alert("Pro is coming", isPresented: $showsProNotice) {
